@@ -1,0 +1,7 @@
+# MyRepLog – Política de privacidad / Privacy Policy
+
+Política de privacidad de la app **MyRepLog**, en español e inglés. Última actualización: 6 de diciembre de 2026.
+
+Privacy policy of the **MyRepLog** app, in Spanish and English. Last updated: December 6, 2026.
+
+Página web / Web page: https://saetabislabs.github.io/myreplog-privacidad/
